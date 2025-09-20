@@ -1,0 +1,186 @@
+{
+    "director": {
+        "id": 1,
+        "name": "Сергей",
+        "age": 30,
+        "role": "директор"
+    },
+    "employees": [
+        {
+            "id": 1,
+            "name": "Сергей",
+            "age": 30,
+            "role": "директор"
+        },
+        {
+            "id": 2,
+            "name": "Инга",
+            "age": 21,
+            "role": "бухгалтер"
+        },
+        {
+            "id": 3,
+            "name": "Анна",
+            "age": 26,
+            "role": "ветеринар"
+        },
+        {
+            "id": 4,
+            "name": "Анна",
+            "age": 30,
+            "role": "ветеринар"
+        },
+        {
+            "id": 5,
+            "name": "Игорь",
+            "age": 45,
+            "role": "смотритель"
+        },
+        {
+            "id": 6,
+            "name": "Элеонора",
+            "age": 27,
+            "role": "смотритель"
+        },
+        {
+            "id": 7,
+            "name": "Злата",
+            "age": 22,
+            "role": "смотритель"
+        },
+        {
+            "id": 8,
+            "name": "Олег",
+            "age": 20,
+            "role": "смотритель"
+        },
+        {
+            "id": 9,
+            "name": "Иван",
+            "age": 30,
+            "role": "охранник"
+        }
+    ],
+    "animals": [
+        {
+            "id": 101,
+            "name": "Бурый медведь",
+            "age": 6,
+            "type": "Mammal",
+            "extra": {
+                "fur_type": "бурый"
+            },
+            "caretaker_id": 5
+        },
+        {
+            "id": 102,
+            "name": "Белый медведь",
+            "age": 4,
+            "type": "Mammal",
+            "extra": {
+                "fur_type": "белый"
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 103,
+            "name": "Лиса",
+            "age": 3,
+            "type": "Mammal",
+            "extra": {
+                "fur_type": "рыжий"
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 104,
+            "name": "Зебра",
+            "age": 5,
+            "type": "Mammal",
+            "extra": {
+                "fur_type": "полосатая"
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 201,
+            "name": "Соловей",
+            "age": 2,
+            "type": "Bird",
+            "extra": {
+                "can_fly": true
+            },
+            "caretaker_id": 6
+        },
+        {
+            "id": 202,
+            "name": "Попугай",
+            "age": 3,
+            "type": "Bird",
+            "extra": {
+                "can_fly": false
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 203,
+            "name": "Иволга",
+            "age": 1,
+            "type": "Bird",
+            "extra": {
+                "can_fly": true
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 204,
+            "name": "Страус",
+            "age": 4,
+            "type": "Bird",
+            "extra": {
+                "can_fly": false
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 301,
+            "name": "Черепаха",
+            "age": 5,
+            "type": "Reptile",
+            "extra": {
+                "is_venomous": false
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 302,
+            "name": "Кобра",
+            "age": 1,
+            "type": "Reptile",
+            "extra": {
+                "is_venomous": true
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 303,
+            "name": "Эфа",
+            "age": 1,
+            "type": "Reptile",
+            "extra": {
+                "is_venomous": true
+            },
+            "caretaker_id": null
+        },
+        {
+            "id": 304,
+            "name": "Полоз",
+            "age": 1,
+            "type": "Reptile",
+            "extra": {
+                "is_venomous": false
+            },
+            "caretaker_id": null
+        }
+    ]
+}
